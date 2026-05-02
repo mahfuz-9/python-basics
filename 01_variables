@@ -1,0 +1,9 @@
+# Variables in Python
+
+x = 10
+name = "Mahfuz"
+pi = 3.1416
+
+print("Integer:", x)
+print("String:", name)
+print("Float:", pi)
